@@ -1,0 +1,57 @@
+# ═══════════════════════════════════════════════════════════
+# Dell Compatibility Engine — Python Dependencies
+# ═══════════════════════════════════════════════════════════
+email-validator>=2.0.0
+# ─── Core Framework ───────────────────────────────────────
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.19
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+pydantic==2.10.4
+pydantic-settings==2.7.1
+
+# ─── Database ─────────────────────────────────────────────
+sqlalchemy[asyncio]==2.0.36
+asyncpg==0.30.0
+alembic==1.14.1
+greenlet==3.1.1
+
+# ─── Neo4j ────────────────────────────────────────────────
+neo4j==5.27.0
+
+# ─── Redis ────────────────────────────────────────────────
+redis[hiredis]==5.2.1
+
+# ─── Vector Store ─────────────────────────────────────────
+qdrant-client==1.12.1
+
+# ─── AI / LLM ────────────────────────────────────────────
+langchain==0.3.14
+langchain-openai==0.3.0
+langchain-community==0.3.14
+langgraph==0.2.62
+openai==1.58.1
+tiktoken==0.8.0
+
+# ─── PDF Processing ──────────────────────────────────────
+pymupdf==1.25.3
+pdfplumber==0.11.4
+pytesseract==0.3.13
+unstructured==0.16.12
+reportlab==4.1.0
+
+# ─── Data Processing ─────────────────────────────────────
+pandas==2.2.3
+numpy==1.26.4
+
+# ─── HTTP / Async ────────────────────────────────────────
+httpx==0.28.1
+aiofiles==24.1.0
+
+# ─── Utilities ────────────────────────────────────────────
+python-dotenv==1.0.1
+structlog==24.4.0
+tenacity==9.0.0
+semver==3.0.2
+orjson==3.10.13
